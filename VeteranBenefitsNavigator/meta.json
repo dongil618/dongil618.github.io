@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T18:07:41+00:00",
+  "generatedAt": "2026-12-02T00:57:47+00:00",
   "files": {
     "benefits": {
       "bytes": 16336,
@@ -10,7 +10,7 @@
       "items": 100
     },
     "va_rates": {
-      "bytes": 3712,
+      "bytes": 3719,
       "items": 10
     }
   }
