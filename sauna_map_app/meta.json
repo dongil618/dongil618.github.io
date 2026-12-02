@@ -1,10 +1,10 @@
 {
   "source": "행정안전부_생활_목욕장업 조회서비스",
   "sourceUrl": "https://apis.data.go.kr/1741000/public_baths/info",
-  "generatedAt": "2026-12-01T08:32:34.171329Z",
-  "sourceUpdatedAt": "2026-11-29 22:55:54",
-  "totalCount": 5576,
+  "generatedAt": "2026-12-02T15:08:11.400855Z",
+  "sourceUpdatedAt": "2026-12-01 22:56:10",
+  "totalCount": 5577,
   "enrichedCount": 0,
-  "contentHash": "2865135f2d13a87ee1f28fb28a909917212192c19a14e782d880a64f21f58433",
+  "contentHash": "77aa950625d02b56cf51601b552d02a4001e51460ff2ad25c4a5f02688b4b15c",
   "coordinateSystem": "WGS84 (converted from EPSG:5174)"
 }
