@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "datasetUrl": "https://dongil618.github.io/lotto-hotplace/lotto_dataset.json",
-  "generatedAt": "2026-11-29T08:50:08+09:00",
-  "drawCount": 991,
-  "storeCount": 10576,
-  "winningHistoryCount": 62967,
+  "generatedAt": "2026-12-06T09:22:34+09:00",
+  "drawCount": 992,
+  "storeCount": 10593,
+  "winningHistoryCount": 63066,
   "fromDraw": 262,
-  "toDraw": 1252,
+  "toDraw": 1253,
   "missingDraws": []
 }
