@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "source": "행정안전부_동물_동물병원 조회서비스",
   "sourceUrl": "https://apis.data.go.kr/1741000/animal_hospitals/info",
-  "generatedAt": "2026-12-08T06:07:00Z",
-  "sourceUpdatedAt": "2026-12-07 10:40:45",
-  "totalCount": 5266,
+  "generatedAt": "2026-12-09T03:40:52Z",
+  "sourceUpdatedAt": "2026-12-08 22:02:32",
+  "totalCount": 5267,
   "verifiedCount": 3154,
-  "contentHash": "165d0b4cd90dc3ce345017e3adbb13ec3d9c9c690d48c6464a8b576de7b2ea48",
+  "contentHash": "5abe1b9e15a92dfb9ad0f567c67b629d4955840445e9fe6149bef3b75aa74003",
   "coordinateSystem": "WGS84 (converted from EPSG:5174)"
 }
