@@ -5140,7 +5140,7 @@
     "bathRoomCount": 4,
     "permitDate": "2023-02-23",
     "closedDate": null,
-    "updatedAt": "2025-12-15 16:15:28",
+    "updatedAt": "2026-12-08 21:28:45",
     "localGovernmentCode": "5690000",
     "source": "행정안전부_생활_목욕장업 조회서비스"
   },
@@ -31098,6 +31098,27 @@
     "closedDate": null,
     "updatedAt": "2026-12-07 21:56:06",
     "localGovernmentCode": "3740000",
+    "source": "행정안전부_생활_목욕장업 조회서비스"
+  },
+  {
+    "id": "3120000-202-2026-00001",
+    "name": "루프 사우나 프라이빗 신촌",
+    "type": "sauna",
+    "latitude": 37.5566484,
+    "longitude": 126.9395726,
+    "address": "서울특별시 서대문구 연세로2길 49, 지하 1층 (창천동)",
+    "roadAddress": "서울특별시 서대문구 연세로2길 49, 지하 1층 (창천동)",
+    "lotAddress": "서울특별시 서대문구 창천동 20-33 지하 1층",
+    "phone": "",
+    "statusCode": "01",
+    "status": "영업/정상",
+    "detailStatus": "영업",
+    "hasSweatRoom": false,
+    "bathRoomCount": 3,
+    "permitDate": "2026-12-07",
+    "closedDate": null,
+    "updatedAt": "2026-12-08 22:27:07",
+    "localGovernmentCode": "3120000",
     "source": "행정안전부_생활_목욕장업 조회서비스"
   },
   {
@@ -62365,7 +62386,7 @@
     "bathRoomCount": 11,
     "permitDate": "2017-07-27",
     "closedDate": null,
-    "updatedAt": "2026-04-30 22:39:31",
+    "updatedAt": "2026-12-08 22:26:06",
     "localGovernmentCode": "3360000",
     "source": "행정안전부_생활_목욕장업 조회서비스"
   },
