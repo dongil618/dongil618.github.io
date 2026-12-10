@@ -89993,7 +89993,7 @@
     "status": "영업/정상",
     "permitDate": "2023-01-10",
     "closedDate": null,
-    "sourceUpdatedAt": "2026-07-31 21:32:00",
+    "sourceUpdatedAt": "2026-12-09 21:31:29",
     "localGovernmentCode": "4080000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": {
@@ -90871,7 +90871,7 @@
     "status": "영업/정상",
     "permitDate": "2017-08-03",
     "closedDate": null,
-    "sourceUpdatedAt": "2026-06-05 03:03:03",
+    "sourceUpdatedAt": "2026-12-09 21:31:31",
     "localGovernmentCode": "3830000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": {
@@ -220947,7 +220947,7 @@
     "status": "영업/정상",
     "permitDate": "2017-10-12",
     "closedDate": null,
-    "sourceUpdatedAt": "2026-09-22 22:02:00",
+    "sourceUpdatedAt": "2026-12-09 22:01:30",
     "localGovernmentCode": "3310000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": null,
@@ -222302,6 +222302,134 @@
     "realtime": null
   },
   {
+    "id": "330000001020210003",
+    "name": "24시 리본동물의료센터",
+    "lat": 35.2028705,
+    "lng": 129.0809762,
+    "address": "부산광역시 동래구 충렬대로 194, 동림빌딩 2층 (명륜동)",
+    "roadAddress": "부산광역시 동래구 충렬대로 194, 동림빌딩 2층 (명륜동)",
+    "lotAddress": "부산광역시 동래구 명륜동 506-13 동림빌딩",
+    "sido": "부산광역시",
+    "sigungu": "동래구",
+    "phone": "051-711-0006",
+    "phones": [
+      {
+        "type": "main",
+        "phone": "051-711-0006",
+        "verifiedAt": null
+      }
+    ],
+    "statusCode": "01",
+    "status": "영업/정상",
+    "permitDate": "2021-03-31",
+    "closedDate": null,
+    "sourceUpdatedAt": "2026-12-09 22:01:28",
+    "localGovernmentCode": "3300000",
+    "source": "행정안전부_동물_동물병원 조회서비스",
+    "verified": {
+      "sourceType": "mapApi",
+      "sourceUrl": "https://m.place.naver.com/pet/1887930511/home",
+      "verifiedAt": "2026-08-19T23:53:22+09:00",
+      "verifiedBy": "admin",
+      "confidenceScore": 10,
+      "is24hGeneral": true,
+      "is24hEmergency": false,
+      "nightEmergency": false,
+      "holidayOpen": true,
+      "hours": [
+        {
+          "day": 1,
+          "open": 0,
+          "close": 1440,
+          "nightOpen": null,
+          "nightClose": null,
+          "emergencyOpen": null,
+          "emergencyClose": null,
+          "isClosed": false,
+          "breakStart": 780,
+          "breakEnd": 855
+        },
+        {
+          "day": 2,
+          "open": 0,
+          "close": 1440,
+          "nightOpen": null,
+          "nightClose": null,
+          "emergencyOpen": null,
+          "emergencyClose": null,
+          "isClosed": false,
+          "breakStart": 780,
+          "breakEnd": 855
+        },
+        {
+          "day": 3,
+          "open": 0,
+          "close": 1440,
+          "nightOpen": null,
+          "nightClose": null,
+          "emergencyOpen": null,
+          "emergencyClose": null,
+          "isClosed": false,
+          "breakStart": 780,
+          "breakEnd": 855
+        },
+        {
+          "day": 4,
+          "open": 0,
+          "close": 1440,
+          "nightOpen": null,
+          "nightClose": null,
+          "emergencyOpen": null,
+          "emergencyClose": null,
+          "isClosed": false,
+          "breakStart": 780,
+          "breakEnd": 855
+        },
+        {
+          "day": 5,
+          "open": 0,
+          "close": 1440,
+          "nightOpen": null,
+          "nightClose": null,
+          "emergencyOpen": null,
+          "emergencyClose": null,
+          "isClosed": false,
+          "breakStart": 780,
+          "breakEnd": 855
+        },
+        {
+          "day": 6,
+          "open": 0,
+          "close": 1440,
+          "nightOpen": null,
+          "nightClose": null,
+          "emergencyOpen": null,
+          "emergencyClose": null,
+          "isClosed": false,
+          "breakStart": 780,
+          "breakEnd": 855
+        },
+        {
+          "day": 7,
+          "open": 0,
+          "close": 1440,
+          "nightOpen": null,
+          "nightClose": null,
+          "emergencyOpen": null,
+          "emergencyClose": null,
+          "isClosed": false,
+          "breakStart": 780,
+          "breakEnd": 855
+        }
+      ],
+      "specialHours": [],
+      "species": [],
+      "facilities": [],
+      "notes": "일요일도 정상진료합니다. 공휴일도 24시간 진료합니다."
+    },
+    "realtime": null
+  },
+  {
     "id": "330000001020190002",
     "name": "귀나은 귀전문 동물의료센터",
     "lat": 35.1961877,
@@ -223625,7 +223753,7 @@
     "status": "영업/정상",
     "permitDate": "2021-09-07",
     "closedDate": null,
-    "sourceUpdatedAt": "2026-05-10 22:01:50",
+    "sourceUpdatedAt": "2026-12-09 22:01:28",
     "localGovernmentCode": "3300000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": {
