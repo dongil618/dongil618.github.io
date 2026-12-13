@@ -5955,7 +5955,7 @@
     "status": "영업/정상",
     "permitDate": "2020-03-16",
     "closedDate": null,
-    "sourceUpdatedAt": "2026-06-25 03:03:03",
+    "sourceUpdatedAt": "2026-12-12 21:01:28",
     "localGovernmentCode": "4191000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": {
@@ -13889,7 +13889,7 @@
     "status": "영업/정상",
     "permitDate": "2017-03-07",
     "closedDate": null,
-    "sourceUpdatedAt": "2026-09-02 21:02:00",
+    "sourceUpdatedAt": "2026-12-12 21:01:27",
     "localGovernmentCode": "3940000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": null,
@@ -34537,7 +34537,7 @@
     "status": "영업/정상",
     "permitDate": "2016-07-11",
     "closedDate": null,
-    "sourceUpdatedAt": "2026-11-27 21:01:37",
+    "sourceUpdatedAt": "2026-12-12 21:01:27",
     "localGovernmentCode": "4020000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": {
@@ -78311,7 +78311,7 @@
     "status": "영업/정상",
     "permitDate": "2022-04-14",
     "closedDate": null,
-    "sourceUpdatedAt": "2026-05-09 03:03:03",
+    "sourceUpdatedAt": "2026-12-12 21:31:27",
     "localGovernmentCode": "3740000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": {
@@ -148331,7 +148331,7 @@
     "status": "영업/정상",
     "permitDate": "2019-04-11",
     "closedDate": null,
-    "sourceUpdatedAt": "2026-03-26 22:31:23",
+    "sourceUpdatedAt": "2026-12-12 21:31:27",
     "localGovernmentCode": "5350000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": {
@@ -180491,7 +180491,7 @@
     "status": "영업/정상",
     "permitDate": "2015-10-14",
     "closedDate": null,
-    "sourceUpdatedAt": "2026-05-10 22:08:36",
+    "sourceUpdatedAt": "2026-12-12 21:31:27",
     "localGovernmentCode": "5090000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": {
@@ -232965,134 +232965,6 @@
     "localGovernmentCode": "3340000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": null,
-    "realtime": null
-  },
-  {
-    "id": "334000001020060001",
-    "name": "한솔동물병원",
-    "lat": 35.1015942,
-    "lng": 128.9962083,
-    "address": "부산광역시 사하구 낙동대로 184 (괴정동)",
-    "roadAddress": "부산광역시 사하구 낙동대로 184 (괴정동)",
-    "lotAddress": "부산광역시 사하구 괴정동 262-1",
-    "sido": "부산광역시",
-    "sigungu": "사하구",
-    "phone": "",
-    "phones": [
-      {
-        "type": "main",
-        "phone": "051-201-0475",
-        "verifiedAt": null
-      }
-    ],
-    "statusCode": "01",
-    "status": "영업/정상",
-    "permitDate": "2006-06-20",
-    "closedDate": null,
-    "sourceUpdatedAt": "2026-05-06 22:46:19",
-    "localGovernmentCode": "3340000",
-    "source": "행정안전부_동물_동물병원 조회서비스",
-    "verified": {
-      "sourceType": "mapApi",
-      "sourceUrl": "https://m.place.naver.com/pet/37972055/home",
-      "verifiedAt": "2026-08-24T14:23:42+09:00",
-      "verifiedBy": "admin",
-      "confidenceScore": 10,
-      "is24hGeneral": false,
-      "is24hEmergency": false,
-      "nightEmergency": false,
-      "holidayOpen": false,
-      "hours": [
-        {
-          "day": 1,
-          "open": 570,
-          "close": 1140,
-          "nightOpen": null,
-          "nightClose": null,
-          "emergencyOpen": null,
-          "emergencyClose": null,
-          "isClosed": false,
-          "breakStart": null,
-          "breakEnd": null
-        },
-        {
-          "day": 2,
-          "open": 570,
-          "close": 1140,
-          "nightOpen": null,
-          "nightClose": null,
-          "emergencyOpen": null,
-          "emergencyClose": null,
-          "isClosed": false,
-          "breakStart": null,
-          "breakEnd": null
-        },
-        {
-          "day": 3,
-          "open": 570,
-          "close": 1140,
-          "nightOpen": null,
-          "nightClose": null,
-          "emergencyOpen": null,
-          "emergencyClose": null,
-          "isClosed": false,
-          "breakStart": null,
-          "breakEnd": null
-        },
-        {
-          "day": 4,
-          "open": 570,
-          "close": 1140,
-          "nightOpen": null,
-          "nightClose": null,
-          "emergencyOpen": null,
-          "emergencyClose": null,
-          "isClosed": false,
-          "breakStart": null,
-          "breakEnd": null
-        },
-        {
-          "day": 5,
-          "open": 570,
-          "close": 1140,
-          "nightOpen": null,
-          "nightClose": null,
-          "emergencyOpen": null,
-          "emergencyClose": null,
-          "isClosed": false,
-          "breakStart": null,
-          "breakEnd": null
-        },
-        {
-          "day": 6,
-          "open": 570,
-          "close": 960,
-          "nightOpen": null,
-          "nightClose": null,
-          "emergencyOpen": null,
-          "emergencyClose": null,
-          "isClosed": false,
-          "breakStart": null,
-          "breakEnd": null
-        },
-        {
-          "day": 7,
-          "open": null,
-          "close": null,
-          "nightOpen": null,
-          "nightClose": null,
-          "emergencyOpen": null,
-          "emergencyClose": null,
-          "isClosed": true,
-          "breakStart": null,
-          "breakEnd": null
-        }
-      ],
-      "specialHours": [],
-      "species": [],
-      "facilities": [],
-      "notes": null
-    },
     "realtime": null
   },
   {
@@ -286403,7 +286275,7 @@
     "status": "영업/정상",
     "permitDate": "2022-04-26",
     "closedDate": null,
-    "sourceUpdatedAt": "2026-09-23 22:02:00",
+    "sourceUpdatedAt": "2026-12-12 22:01:27",
     "localGovernmentCode": "3050000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": {
@@ -415101,7 +414973,7 @@
     "status": "영업/정상",
     "permitDate": "1994-06-21",
     "closedDate": null,
-    "sourceUpdatedAt": "2025-12-15 16:15:28",
+    "sourceUpdatedAt": "2026-12-12 22:31:27",
     "localGovernmentCode": "6510000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": null,
@@ -415985,7 +415857,7 @@
     "status": "영업/정상",
     "permitDate": "2026-03-31",
     "closedDate": null,
-    "sourceUpdatedAt": "2026-04-14 03:03:03",
+    "sourceUpdatedAt": "2026-12-12 22:31:27",
     "localGovernmentCode": "6510000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": {
