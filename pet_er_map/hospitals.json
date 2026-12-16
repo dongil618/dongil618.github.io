@@ -34537,7 +34537,7 @@
     "status": "영업/정상",
     "permitDate": "2016-07-11",
     "closedDate": null,
-    "sourceUpdatedAt": "2026-12-12 21:01:27",
+    "sourceUpdatedAt": "2026-12-16 21:02:00",
     "localGovernmentCode": "4020000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": {
@@ -42413,7 +42413,7 @@
     "status": "영업/정상",
     "permitDate": "2010-09-10",
     "closedDate": null,
-    "sourceUpdatedAt": "2026-02-10 21:01:59",
+    "sourceUpdatedAt": "2026-12-16 21:02:00",
     "localGovernmentCode": "3990000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": {
@@ -43909,7 +43909,7 @@
     "status": "영업/정상",
     "permitDate": "2014-12-04",
     "closedDate": null,
-    "sourceUpdatedAt": "2025-12-15 16:15:28",
+    "sourceUpdatedAt": "2026-12-16 21:02:00",
     "localGovernmentCode": "3990000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": {
@@ -116720,6 +116720,134 @@
     "realtime": null
   },
   {
+    "id": "407000001020230005",
+    "name": "24시 바른동물메디컬센터",
+    "lat": 37.268255,
+    "lng": 127.448547,
+    "address": "경기도 이천시 구만리로 114 (진리동)",
+    "roadAddress": "경기도 이천시 구만리로 114 (진리동)",
+    "lotAddress": "경기도 이천시 진리동 367-1",
+    "sido": "경기도",
+    "sigungu": "이천시",
+    "phone": "031-637-7959",
+    "phones": [
+      {
+        "type": "main",
+        "phone": "031-637-7959",
+        "verifiedAt": null
+      }
+    ],
+    "statusCode": "01",
+    "status": "영업/정상",
+    "permitDate": "2023-12-29",
+    "closedDate": null,
+    "sourceUpdatedAt": "2026-12-16 21:32:00",
+    "localGovernmentCode": "4070000",
+    "source": "행정안전부_동물_동물병원 조회서비스",
+    "verified": {
+      "sourceType": "mapApi",
+      "sourceUrl": "https://m.place.naver.com/pet/1340243850/home",
+      "verifiedAt": "2026-08-24T11:09:10+09:00",
+      "verifiedBy": "admin",
+      "confidenceScore": 10,
+      "is24hGeneral": true,
+      "is24hEmergency": false,
+      "nightEmergency": false,
+      "holidayOpen": true,
+      "hours": [
+        {
+          "day": 1,
+          "open": 0,
+          "close": 1440,
+          "nightOpen": null,
+          "nightClose": null,
+          "emergencyOpen": null,
+          "emergencyClose": null,
+          "isClosed": false,
+          "breakStart": 750,
+          "breakEnd": 840
+        },
+        {
+          "day": 2,
+          "open": 0,
+          "close": 1440,
+          "nightOpen": null,
+          "nightClose": null,
+          "emergencyOpen": null,
+          "emergencyClose": null,
+          "isClosed": false,
+          "breakStart": 750,
+          "breakEnd": 840
+        },
+        {
+          "day": 3,
+          "open": 0,
+          "close": 1440,
+          "nightOpen": null,
+          "nightClose": null,
+          "emergencyOpen": null,
+          "emergencyClose": null,
+          "isClosed": false,
+          "breakStart": 750,
+          "breakEnd": 840
+        },
+        {
+          "day": 4,
+          "open": 0,
+          "close": 1440,
+          "nightOpen": null,
+          "nightClose": null,
+          "emergencyOpen": null,
+          "emergencyClose": null,
+          "isClosed": false,
+          "breakStart": 750,
+          "breakEnd": 840
+        },
+        {
+          "day": 5,
+          "open": 0,
+          "close": 1440,
+          "nightOpen": null,
+          "nightClose": null,
+          "emergencyOpen": null,
+          "emergencyClose": null,
+          "isClosed": false,
+          "breakStart": 750,
+          "breakEnd": 840
+        },
+        {
+          "day": 6,
+          "open": 0,
+          "close": 1440,
+          "nightOpen": null,
+          "nightClose": null,
+          "emergencyOpen": null,
+          "emergencyClose": null,
+          "isClosed": false,
+          "breakStart": 750,
+          "breakEnd": 840
+        },
+        {
+          "day": 7,
+          "open": 0,
+          "close": 1440,
+          "nightOpen": null,
+          "nightClose": null,
+          "emergencyOpen": null,
+          "emergencyClose": null,
+          "isClosed": false,
+          "breakStart": 750,
+          "breakEnd": 840
+        }
+      ],
+      "specialHours": [],
+      "species": [],
+      "facilities": [],
+      "notes": null
+    },
+    "realtime": null
+  },
+  {
     "id": "407000001020160001",
     "name": "24시스마일동물의료센터동물병원",
     "lat": 37.2731072,
@@ -117405,134 +117533,6 @@
     "localGovernmentCode": "4070000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": null,
-    "realtime": null
-  },
-  {
-    "id": "407000001020230005",
-    "name": "바른동물병원",
-    "lat": 37.268255,
-    "lng": 127.448547,
-    "address": "경기도 이천시 구만리로 114 (진리동)",
-    "roadAddress": "경기도 이천시 구만리로 114 (진리동)",
-    "lotAddress": "경기도 이천시 진리동 367-1",
-    "sido": "경기도",
-    "sigungu": "이천시",
-    "phone": "031-637-7959",
-    "phones": [
-      {
-        "type": "main",
-        "phone": "031-637-7959",
-        "verifiedAt": null
-      }
-    ],
-    "statusCode": "01",
-    "status": "영업/정상",
-    "permitDate": "2023-12-29",
-    "closedDate": null,
-    "sourceUpdatedAt": "2026-09-29 21:32:00",
-    "localGovernmentCode": "4070000",
-    "source": "행정안전부_동물_동물병원 조회서비스",
-    "verified": {
-      "sourceType": "mapApi",
-      "sourceUrl": "https://m.place.naver.com/pet/1340243850/home",
-      "verifiedAt": "2026-08-24T11:09:10+09:00",
-      "verifiedBy": "admin",
-      "confidenceScore": 10,
-      "is24hGeneral": true,
-      "is24hEmergency": false,
-      "nightEmergency": false,
-      "holidayOpen": true,
-      "hours": [
-        {
-          "day": 1,
-          "open": 0,
-          "close": 1440,
-          "nightOpen": null,
-          "nightClose": null,
-          "emergencyOpen": null,
-          "emergencyClose": null,
-          "isClosed": false,
-          "breakStart": 750,
-          "breakEnd": 840
-        },
-        {
-          "day": 2,
-          "open": 0,
-          "close": 1440,
-          "nightOpen": null,
-          "nightClose": null,
-          "emergencyOpen": null,
-          "emergencyClose": null,
-          "isClosed": false,
-          "breakStart": 750,
-          "breakEnd": 840
-        },
-        {
-          "day": 3,
-          "open": 0,
-          "close": 1440,
-          "nightOpen": null,
-          "nightClose": null,
-          "emergencyOpen": null,
-          "emergencyClose": null,
-          "isClosed": false,
-          "breakStart": 750,
-          "breakEnd": 840
-        },
-        {
-          "day": 4,
-          "open": 0,
-          "close": 1440,
-          "nightOpen": null,
-          "nightClose": null,
-          "emergencyOpen": null,
-          "emergencyClose": null,
-          "isClosed": false,
-          "breakStart": 750,
-          "breakEnd": 840
-        },
-        {
-          "day": 5,
-          "open": 0,
-          "close": 1440,
-          "nightOpen": null,
-          "nightClose": null,
-          "emergencyOpen": null,
-          "emergencyClose": null,
-          "isClosed": false,
-          "breakStart": 750,
-          "breakEnd": 840
-        },
-        {
-          "day": 6,
-          "open": 0,
-          "close": 1440,
-          "nightOpen": null,
-          "nightClose": null,
-          "emergencyOpen": null,
-          "emergencyClose": null,
-          "isClosed": false,
-          "breakStart": 750,
-          "breakEnd": 840
-        },
-        {
-          "day": 7,
-          "open": 0,
-          "close": 1440,
-          "nightOpen": null,
-          "nightClose": null,
-          "emergencyOpen": null,
-          "emergencyClose": null,
-          "isClosed": false,
-          "breakStart": 750,
-          "breakEnd": 840
-        }
-      ],
-      "specialHours": [],
-      "species": [],
-      "facilities": [],
-      "notes": null
-    },
     "realtime": null
   },
   {
@@ -179659,7 +179659,7 @@
     "status": "영업/정상",
     "permitDate": "2019-08-12",
     "closedDate": null,
-    "sourceUpdatedAt": "2026-10-16 21:32:00",
+    "sourceUpdatedAt": "2026-12-16 21:32:00",
     "localGovernmentCode": "5070000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": {
@@ -276411,7 +276411,7 @@
     "status": "영업/정상",
     "permitDate": "1983-10-10",
     "closedDate": null,
-    "sourceUpdatedAt": "2026-05-01 22:01:42",
+    "sourceUpdatedAt": "2026-12-16 22:02:38",
     "localGovernmentCode": "3160000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": {
@@ -322700,6 +322700,28 @@
     "realtime": null
   },
   {
+    "id": "323000001020260005",
+    "name": "정원 펫클리닉",
+    "lat": 37.4795622,
+    "lng": 127.1424457,
+    "address": "서울특별시 송파구 위례광장로 170, 상가비동 B112호 (장지동, 힐스테이트송파위례)",
+    "roadAddress": "서울특별시 송파구 위례광장로 170, 상가비동 B112호 (장지동, 힐스테이트송파위례)",
+    "lotAddress": "서울특별시 송파구 장지동 883 힐스테이트송파위례",
+    "sido": "서울특별시",
+    "sigungu": "송파구",
+    "phone": "",
+    "phones": [],
+    "statusCode": "01",
+    "status": "영업/정상",
+    "permitDate": "2026-12-15",
+    "closedDate": null,
+    "sourceUpdatedAt": "2026-12-16 22:02:00",
+    "localGovernmentCode": "3230000",
+    "source": "행정안전부_동물_동물병원 조회서비스",
+    "verified": null,
+    "realtime": null
+  },
+  {
     "id": "323000001020030006",
     "name": "준동물병원",
     "lat": 37.510218,
@@ -329311,7 +329333,7 @@
     "status": "영업/정상",
     "permitDate": "2016-03-03",
     "closedDate": null,
-    "sourceUpdatedAt": "2026-05-11 22:02:36",
+    "sourceUpdatedAt": "2026-12-16 22:02:00",
     "localGovernmentCode": "3180000",
     "source": "행정안전부_동물_동물병원 조회서비스",
     "verified": {
@@ -438623,6 +438645,28 @@
       "facilities": [],
       "notes": null
     },
+    "realtime": null
+  },
+  {
+    "id": "445000001020260002",
+    "name": "우직한 동물병원",
+    "lat": 36.9103817,
+    "lng": 127.5113816,
+    "address": "충청북도 진천군 덕산읍 용몽로 34",
+    "roadAddress": "충청북도 진천군 덕산읍 용몽로 34",
+    "lotAddress": "충청북도 진천군 덕산읍 용몽리 579-99",
+    "sido": "충청북도",
+    "sigungu": "진천군",
+    "phone": "",
+    "phones": [],
+    "statusCode": "01",
+    "status": "영업/정상",
+    "permitDate": "2026-12-15",
+    "closedDate": null,
+    "sourceUpdatedAt": "2026-12-16 22:32:00",
+    "localGovernmentCode": "4450000",
+    "source": "행정안전부_동물_동물병원 조회서비스",
+    "verified": null,
     "realtime": null
   },
   {
