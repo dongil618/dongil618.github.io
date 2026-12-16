@@ -36792,6 +36792,27 @@
     "source": "행정안전부_생활_목욕장업 조회서비스"
   },
   {
+    "id": "5380000-202-2026-00002",
+    "name": "바디아크양산",
+    "type": "localBath",
+    "latitude": 35.3185017,
+    "longitude": 128.999933,
+    "address": "경상남도 양산시 물금읍 야리로 5, 202호",
+    "roadAddress": "경상남도 양산시 물금읍 야리로 5, 202호",
+    "lotAddress": "경상남도 양산시 물금읍 가촌리 1269-5",
+    "phone": "",
+    "statusCode": "01",
+    "status": "영업/정상",
+    "detailStatus": "영업",
+    "hasSweatRoom": false,
+    "bathRoomCount": 1,
+    "permitDate": "2026-12-14",
+    "closedDate": null,
+    "updatedAt": "2026-12-15 21:56:35",
+    "localGovernmentCode": "5380000",
+    "source": "행정안전부_생활_목욕장업 조회서비스"
+  },
+  {
     "id": "5660000-202-2026-00009",
     "name": "바디아크천안점",
     "type": "jjimjilbang",
@@ -38868,27 +38889,6 @@
     "closedDate": null,
     "updatedAt": "2026-05-02 22:38:06",
     "localGovernmentCode": "3390000",
-    "source": "행정안전부_생활_목욕장업 조회서비스"
-  },
-  {
-    "id": "5040000-202-1987-00002",
-    "name": "백천탕",
-    "type": "localBath",
-    "latitude": 36.0397477,
-    "longitude": 129.3629033,
-    "address": "경상북도 포항시 북구 용당로139번길 4 (신흥동)",
-    "roadAddress": "경상북도 포항시 북구 용당로139번길 4 (신흥동)",
-    "lotAddress": "경상북도 포항시 북구 신흥동 702-5",
-    "phone": "054-247-1493",
-    "statusCode": "01",
-    "status": "영업/정상",
-    "detailStatus": "영업",
-    "hasSweatRoom": false,
-    "bathRoomCount": 0,
-    "permitDate": "1987-12-14",
-    "closedDate": null,
-    "updatedAt": "2026-04-29 22:37:43",
-    "localGovernmentCode": "5020000",
     "source": "행정안전부_생활_목욕장업 조회서비스"
   },
   {
@@ -61294,7 +61294,7 @@
     "bathRoomCount": 0,
     "permitDate": "1990-01-01",
     "closedDate": null,
-    "updatedAt": "2025-12-15 16:15:28",
+    "updatedAt": "2026-12-15 21:56:35",
     "localGovernmentCode": "3830000",
     "source": "행정안전부_생활_목욕장업 조회서비스"
   },
@@ -77128,7 +77128,7 @@
     "bathRoomCount": 9,
     "permitDate": "2016-01-07",
     "closedDate": null,
-    "updatedAt": "2026-04-29 22:40:01",
+    "updatedAt": "2026-12-15 22:26:37",
     "localGovernmentCode": "3150000",
     "source": "행정안전부_생활_목욕장업 조회서비스"
   },
@@ -84268,7 +84268,7 @@
     "bathRoomCount": 0,
     "permitDate": "1992-09-25",
     "closedDate": null,
-    "updatedAt": "2025-12-15 16:15:28",
+    "updatedAt": "2026-12-15 21:56:35",
     "localGovernmentCode": "5670000",
     "source": "행정안전부_생활_목욕장업 조회서비스"
   },
@@ -92164,7 +92164,7 @@
     "bathRoomCount": 0,
     "permitDate": "1989-02-04",
     "closedDate": null,
-    "updatedAt": "2025-12-15 16:15:28",
+    "updatedAt": "2026-12-15 21:56:35",
     "localGovernmentCode": "3830000",
     "source": "행정안전부_생활_목욕장업 조회서비스"
   },
@@ -113038,7 +113038,7 @@
     "bathRoomCount": 0,
     "permitDate": "2011-11-21",
     "closedDate": null,
-    "updatedAt": "2025-12-15 16:15:28",
+    "updatedAt": "2026-12-15 21:26:36",
     "localGovernmentCode": "4191000",
     "source": "행정안전부_생활_목욕장업 조회서비스"
   },
