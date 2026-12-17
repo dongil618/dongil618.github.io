@@ -23578,7 +23578,7 @@
     "bathRoomCount": 1,
     "permitDate": "2020-07-20",
     "closedDate": null,
-    "updatedAt": "2026-05-09 22:57:14",
+    "updatedAt": "2026-12-17 22:56:50",
     "localGovernmentCode": "6520000",
     "source": "행정안전부_생활_목욕장업 조회서비스"
   },
@@ -29458,7 +29458,7 @@
     "bathRoomCount": 6,
     "permitDate": "2011-11-22",
     "closedDate": null,
-    "updatedAt": "2026-02-27 22:59:14",
+    "updatedAt": "2026-12-17 22:56:35",
     "localGovernmentCode": "6510000",
     "source": "행정안전부_생활_목욕장업 조회서비스"
   },
@@ -64171,7 +64171,7 @@
     "bathRoomCount": 2,
     "permitDate": "2018-02-09",
     "closedDate": null,
-    "updatedAt": "2026-05-07 22:36:30",
+    "updatedAt": "2026-12-17 22:26:35",
     "localGovernmentCode": "3420000",
     "source": "행정안전부_생활_목욕장업 조회서비스"
   },
@@ -70770,6 +70770,27 @@
     "source": "행정안전부_생활_목욕장업 조회서비스"
   },
   {
+    "id": "3871000-202-2026-00004",
+    "name": "예신",
+    "type": "jjimjilbang",
+    "latitude": 37.5040774,
+    "longitude": 126.7752248,
+    "address": "경기도 부천시 원미구 신흥로 223, 신중동역 랜드마크 푸르지오 시티 510호~513호 (중동)",
+    "roadAddress": "경기도 부천시 원미구 신흥로 223, 신중동역 랜드마크 푸르지오 시티 510호~513호 (중동)",
+    "lotAddress": "경기도 부천시 원미구 중동 1059 신중동역 랜드마크 푸르지오 시티 510호~513호",
+    "phone": "032-327-6766",
+    "statusCode": "01",
+    "status": "영업/정상",
+    "detailStatus": "영업",
+    "hasSweatRoom": true,
+    "bathRoomCount": 4,
+    "permitDate": "2026-12-04",
+    "closedDate": null,
+    "updatedAt": "2026-12-17 21:26:35",
+    "localGovernmentCode": "3860000",
+    "source": "행정안전부_생활_목욕장업 조회서비스"
+  },
+  {
     "id": "3960100-202-2026-00003",
     "name": "예신 일산점",
     "type": "jjimjilbang",
@@ -75406,7 +75427,7 @@
     "bathRoomCount": 6,
     "permitDate": "2009-12-24",
     "closedDate": null,
-    "updatedAt": "2025-12-15 16:15:28",
+    "updatedAt": "2026-12-17 21:56:35",
     "localGovernmentCode": "4050000",
     "source": "행정안전부_생활_목욕장업 조회서비스"
   },
@@ -77338,7 +77359,7 @@
     "bathRoomCount": 2,
     "permitDate": "1987-10-06",
     "closedDate": null,
-    "updatedAt": "2026-09-05 22:26:35",
+    "updatedAt": "2026-12-17 22:26:35",
     "localGovernmentCode": "3420000",
     "source": "행정안전부_생활_목욕장업 조회서비스"
   },
@@ -82527,27 +82548,6 @@
     "closedDate": null,
     "updatedAt": "2025-12-15 16:15:28",
     "localGovernmentCode": "4771000",
-    "source": "행정안전부_생활_목욕장업 조회서비스"
-  },
-  {
-    "id": "3150000-202-2000-00028",
-    "name": "인공폭포 목욕장",
-    "type": "jjimjilbang",
-    "latitude": 37.5501995,
-    "longitude": 126.8774253,
-    "address": "서울특별시 강서구 양천로 731 (염창동,,4)",
-    "roadAddress": "서울특별시 강서구 양천로 731 (염창동,,4)",
-    "lotAddress": "서울특별시 강서구 염창동 258-1 ,4",
-    "phone": "02-3661-3252",
-    "statusCode": "01",
-    "status": "영업/정상",
-    "detailStatus": "영업",
-    "hasSweatRoom": true,
-    "bathRoomCount": 2,
-    "permitDate": "2000-12-12",
-    "closedDate": null,
-    "updatedAt": "2026-04-29 22:40:00",
-    "localGovernmentCode": "3150000",
     "source": "행정안전부_생활_목욕장업 조회서비스"
   },
   {
