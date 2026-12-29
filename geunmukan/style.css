@@ -1,0 +1,71 @@
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#211c45;--purple:#5545c6;--muted:#565570;--line:#e4e4f2}
+body{color:var(--ink);margin:0;font:1.0625rem/1.75 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;letter-spacing:-.025em;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--purple);text-underline-offset:.2em;font-weight:650}
+:focus-visible{outline:3px solid #f67b25;outline-offset:5px}
+nav,footer,.wrap{max-width:1120px;width:calc(100% - 3.5rem);margin:auto}
+nav,footer,.brand,.links{display:flex;align-items:center;justify-content:space-between;gap:1.4rem}
+nav{min-height:5rem}
+nav a,footer a{text-decoration:none;color:var(--muted);font-size:1rem}
+nav a:hover,footer a:hover{text-decoration:underline}
+.brand{font-size:1.46rem;gap:.55rem;font-weight:850;color:var(--ink)}
+.brand img{width:2.22rem;border-radius:.62rem}
+h1,h2,h3,summary{line-height:1.26;margin:0;font-weight:800;letter-spacing:-.045em}
+h1{font-size:clamp(2.3rem,4.8vw,4rem)}
+h2{font-size:clamp(1.6rem,3.4vw,2.3rem);margin:0 0 1.1rem}
+p{color:var(--muted);margin:.7rem 0 1.2rem}
+.hero{background:linear-gradient(132deg,#f2f3ff,#e6e4ff 70%,#dbedff);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;gap:1rem}
+.intro{padding:4rem 0}
+.intro p{max-width:25em;font-size:1.15rem;line-height:1.65;margin:1.4rem 0 2rem;color:#454465}
+.intro strong,.policy strong{display:block;color:var(--purple);margin-bottom:.75em;font-weight:750}
+.cta{display:inline-block;padding:.84rem 1.55rem;text-decoration:none;border-radius:1rem;background:var(--purple);color:white}
+.cta:hover{background:#3e32ad}
+.demo{position:relative;height:32rem;align-self:end}
+.demo img{width:60%;border-radius:10% / 4.5%;position:absolute;top:10%;left:2%;box-shadow:0 20px 42px #31226e38;transform:rotate(-5deg);border:4px solid #fff}
+.demo img+img{left:45%;width:52%;top:24%;transform:rotate(6deg);border-color:#68618e}
+.guide{padding:4.4rem 0;display:grid;gap:5rem;grid-template-columns:1fr 1.28fr}
+.guide p{max-width:23em}
+.links{justify-content:flex-start;flex-wrap:wrap;gap:1rem}
+.links a{background:#f2f0ff;padding:.6em 1.1em;border-radius:.8em;text-decoration:none}
+.links a:hover{background:#e6e1ff}
+.guide aside{margin-top:1.2em;font-size:.925rem;color:#636180}
+.steps{padding:0;margin:0;list-style:none}
+.steps li{position:relative;padding:0 0 1.1rem 1.6rem;border-left:2px solid var(--line)}
+.steps li:last-child{border-color:transparent;padding-bottom:0}
+.steps li:before{content:"";background:#7264e9;position:absolute;top:4px;left:-8px;width:14px;height:14px;border-radius:50%;box-shadow:0 0 0 4px white}
+.steps h3{font-size:1.28rem}
+.steps p{margin:.35em 0 .75em}
+section{scroll-margin:1.5rem}
+.faq{padding:3.8rem 0;background:#f7f8fc}
+details{border-bottom:1px solid #dcddeb}
+summary{padding:1.15em 2em 1.15em 0;font-size:1.13rem;cursor:pointer;position:relative;list-style:none;font-weight:700}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';position:absolute;right:0;top:1rem;color:var(--purple);font-size:1.42rem}
+details[open] summary:after{content:'−'}
+details p{max-width:46em;margin-top:0}
+footer{padding:2.4rem 0;font-size:.94rem;color:var(--muted);flex-wrap:wrap}
+.policy{max-width:760px;padding:4rem 0}
+.policy h1{font-size:clamp(2rem,4.85vw,3.1rem)}
+.policy h2{font-size:1.45rem;margin:2.3em 0 .5em}
+.policy li{margin:.6em 0}
+.policy p{color:#404056}
+.policy .notice{background:#f3f2ff;padding:1.2em 1.45em;border-radius:1rem;margin-top:2rem}
+@media(max-width:780px){
+nav,footer,.wrap{width:calc(100% - 2.6rem)}
+nav{min-height:4.3rem;gap:.5rem}
+nav a,footer a{font-size:.94rem}
+.brand{font-size:1.28rem}
+.hero .wrap,.guide{display:block}
+.intro{padding:2.6rem 0 .2rem}
+.intro p{font-size:1.04rem;margin:1rem 0 1.35rem}
+.demo{height:min(73vw,26rem);max-width:29rem;margin:auto}
+.demo img{width:60%;left:5%;top:14%}
+.demo img+img{top:27%;left:48%;width:49%}
+.guide,.faq,.policy{padding:2.8rem 0}
+.steps{margin:2.4rem 0 0 .5rem}
+footer{gap:.5rem}
+}
+@media(max-width:370px){nav .guideLink{display:none}}
+
+body{padding-bottom:env(safe-area-inset-bottom,0px)}
